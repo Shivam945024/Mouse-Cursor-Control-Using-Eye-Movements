@@ -151,3 +151,6 @@ B.Tech – Computer Science & Engineering
 ## 📜 License
 
 This project is created for **educational and research purposes**.
+
+<img width="1920" height="1200" alt="Screenshot 2025-11-13 123437" src="https://github.com/user-attachments/assets/e7e1a213-7b97-49c6-b920-667d59819520" />
+
